@@ -1,6 +1,3 @@
-
-## Overview
-
 Third-party services can be registered in the Service Catalog using the registrar utility and a configuration file described in this section.
 
   
