@@ -1,7 +1,5 @@
 Third-party services can be registered in the Service Catalog using the registrar utility and a configuration file described in this section.
 
-  
-
 ## Configuration File
 ```json
 
@@ -32,7 +30,7 @@ Third-party services can be registered in the Service Catalog using the registra
 }
 ```  
 
-The configuration resembles the properties of the [Service](https://docs.linksmart.eu/display/SC/Service+Catalog+API) object described in the Service Catalog API.
+The configuration resembles the properties of the [Service](https://github.com/linksmart/service-catalog/wiki/API-Documentation) object described in the Service Catalog API.
 
 ## Usage
 
